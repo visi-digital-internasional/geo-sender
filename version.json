@@ -1,0 +1,13 @@
+﻿{
+    "product":  "Geo Sender",
+    "version":  "6.7.16.1",
+    "download_url":  "https://github.com/visi-digital-internasional/geo-sender/releases/latest/download/GeoSenderSetup.exe",
+    "sha256":  "321c72792bfd1353dcad84d960eae4eb37052bc39cb5226b260007c6d1878a82",
+    "mandatory":  false,
+    "published_at":  "2026-07-15T20:04:01.4551440Z",
+    "release_notes":  [
+                          "Installer memakai nama tetap GeoSenderSetup.exe untuk mendukung auto-update GitHub.",
+                          "Aplikasi memeriksa version.json saat dibuka dan menampilkan notifikasi jika versi baru tersedia.",
+                          "Menambahkan pemeriksaan update manual di License Center."
+                      ]
+}
